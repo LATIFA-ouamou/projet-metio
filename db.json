@@ -1,0 +1,48 @@
+{
+  "metio": [
+    {
+  "name": "Paris",
+  "sys": { "country": "FR" },
+  "main": { "temp": 25 },
+  "weather": [ { "description": "ciel dégagé" } ]
+},
+{
+      "name": "Londres",
+      "sys": { "country": "GB" },
+      "main": { "temp": 18 },
+      "weather": [ { "description": "nuageux" } ]
+    },
+     {
+      "name": "Madrid",
+      "sys": { "country": "ES" },
+      "main": { "temp": 32 },
+      "weather": [
+        { "description": "ensoleillé" }
+      ]
+    },
+    {
+      "name": "Berlin",
+      "sys": { "country": "DE" },
+      "main": { "temp": 20 },
+      "weather": [
+        { "description": "pluie légère" }
+      ]
+    },
+    {
+      "name": "Rome",
+      "sys": { "country": "IT" },
+      "main": { "temp": 29 },
+      "weather": [
+        { "description": "partiellement nuageux" }
+      ]
+    },
+    {
+      "name": "Maroc",
+      "sys": { "country": "R" },
+      "main": { "temp": 33 },
+      "weather": [
+        { "description": "partiellement nuageux" }
+      ]
+    }
+  ]
+}
